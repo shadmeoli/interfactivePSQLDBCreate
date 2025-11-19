@@ -1,0 +1,43 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+dbscript      # your CLI binary
+bin/
+
+# Build directories
+_build/
+out/
+dist/
+
+# Go modules
+vendor/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor files
+*.swp
+*.swo
+*.idea/
+.vscode/
+*.iml
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+
+# Test output
+*.test
+coverage.out
+
+# Temporary files
+*.tmp
+*.temp
